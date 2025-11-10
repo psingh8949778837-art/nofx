@@ -1,0 +1,634 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NOFX - Universal AI Trading Operating System</title>
+    <meta name="description" content="NOFX is a universal Agentic Trading OS with multi-agent AI decision making, unified risk control, and low-latency execution across crypto markets.">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+        
+        .gradient-bg {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+        }
+        
+        .gradient-text {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+        
+        .card-hover {
+            transition: all 0.3s ease;
+        }
+        
+        .card-hover:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.15);
+        }
+        
+        .fade-in {
+            animation: fadeIn 0.8s ease-in;
+        }
+        
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        
+        .pulse-slow {
+            animation: pulse 3s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+        }
+    </style>
+</head>
+<body class="bg-gray-50">
+    
+    <!-- Navigation -->
+    <nav class="fixed w-full bg-white/95 backdrop-blur-sm shadow-sm z-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-16">
+                <div class="flex items-center space-x-2">
+                    <div class="w-10 h-10 gradient-bg rounded-lg flex items-center justify-center">
+                        <span class="text-white font-bold text-xl">N</span>
+                    </div>
+                    <span class="text-2xl font-bold gradient-text">NOFX</span>
+                </div>
+                <div class="hidden md:flex space-x-8">
+                    <a href="#features" class="text-gray-700 hover:text-purple-600 transition">Features</a>
+                    <a href="#how-it-works" class="text-gray-700 hover:text-purple-600 transition">How It Works</a>
+                    <a href="#exchanges" class="text-gray-700 hover:text-purple-600 transition">Exchanges</a>
+                    <a href="#team" class="text-gray-700 hover:text-purple-600 transition">Team</a>
+                    <a href="https://github.com/tinkle-community/nofx" target="_blank" class="text-gray-700 hover:text-purple-600 transition">GitHub</a>
+                </div>
+                <div class="flex space-x-4">
+                    <a href="https://t.me/nofx_dev_community" target="_blank" class="px-4 py-2 text-purple-600 hover:text-purple-700 transition font-medium">Join Community</a>
+                    <a href="#investment" class="px-4 py-2 gradient-bg text-white rounded-lg hover:opacity-90 transition font-medium">Invest Now</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="pt-32 pb-20 px-4 sm:px-6 lg:px-8 gradient-bg">
+        <div class="max-w-7xl mx-auto">
+            <div class="text-center fade-in">
+                <div class="inline-block mb-4 px-4 py-2 bg-white/20 backdrop-blur-sm rounded-full text-white text-sm font-medium">
+                    🚀 Backed by Amber.ac • Seed Round Open
+                </div>
+                <h1 class="text-5xl md:text-7xl font-bold text-white mb-6 leading-tight">
+                    Universal AI Trading<br/>Operating System
+                </h1>
+                <p class="text-xl md:text-2xl text-white/90 mb-8 max-w-3xl mx-auto">
+                    Multi-agent AI decision making, unified risk control, and low-latency execution across all financial markets
+                </p>
+                <div class="flex flex-col sm:flex-row gap-4 justify-center items-center">
+                    <a href="https://github.com/tinkle-community/nofx" target="_blank" class="px-8 py-4 bg-white text-purple-600 rounded-lg font-semibold text-lg hover:bg-gray-100 transition shadow-lg">
+                        Get Started Free
+                    </a>
+                    <a href="#demo" class="px-8 py-4 bg-transparent border-2 border-white text-white rounded-lg font-semibold text-lg hover:bg-white/10 transition">
+                        Watch Demo
+                    </a>
+                </div>
+                <div class="mt-12 flex flex-wrap justify-center gap-8 text-white/80">
+                    <div class="text-center">
+                        <div class="text-3xl font-bold">3+</div>
+                        <div class="text-sm">Exchanges</div>
+                    </div>
+                    <div class="text-center">
+                        <div class="text-3xl font-bold">Multi-AI</div>
+                        <div class="text-sm">Models</div>
+                    </div>
+                    <div class="text-center">
+                        <div class="text-3xl font-bold">24/7</div>
+                        <div class="text-sm">Automated</div>
+                    </div>
+                    <div class="text-center">
+                        <div class="text-3xl font-bold">Real-time</div>
+                        <div class="text-sm">Monitoring</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section id="features" class="py-20 px-4 sm:px-6 lg:px-8 bg-white">
+        <div class="max-w-7xl mx-auto">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl md:text-5xl font-bold text-gray-900 mb-4">
+                    Powerful Features for <span class="gradient-text">Smart Trading</span>
+                </h2>
+                <p class="text-xl text-gray-600 max-w-2xl mx-auto">
+                    Built with cutting-edge AI technology and battle-tested in crypto markets
+                </p>
+            </div>
+
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Feature 1 -->
+                <div class="p-8 bg-gradient-to-br from-purple-50 to-blue-50 rounded-2xl card-hover">
+                    <div class="w-14 h-14 gradient-bg rounded-xl flex items-center justify-center mb-6">
+                        <svg class="w-8 h-8 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9.663 17h4.673M12 3v1m6.364 1.636l-.707.707M21 12h-1M4 12H3m3.343-5.657l-.707-.707m2.828 9.9a5 5 0 117.072 0l-.548.547A3.374 3.374 0 0014 18.469V19a2 2 0 11-4 0v-.531c0-.895-.356-1.754-.988-2.386l-.548-.547z"></path>
+                        </svg>
+                    </div>
+                    <h3 class="text-2xl font-bold text-gray-900 mb-3">Multi-Agent AI</h3>
+                    <p class="text-gray-600 leading-relaxed">
+                        Multiple AI models compete and self-evolve. DeepSeek vs Qwen in real-time trading battles with continuous learning from performance.
+                    </p>
+                </div>
+
+                <!-- Feature 2 -->
+                <div class="p-8 bg-gradient-to-br from-blue-50 to-cyan-50 rounded-2xl card-hover">
+                    <div class="w-14 h-14 gradient-bg rounded-xl flex items-center justify-center mb-6">
+                        <svg class="w-8 h-8 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 15v2m-6 4h12a2 2 0 002-2v-6a2 2 0 00-2-2H6a2 2 0 00-2 2v6a2 2 0 002 2zm10-10V7a4 4 0 00-8 0v4h8z"></path>
+                        </svg>
+                    </div>
+                    <h3 class="text-2xl font-bold text-gray-900 mb-3">Unified Risk Control</h3>
+                    <p class="text-gray-600 leading-relaxed">
+                        Advanced position limits, margin management, and mandatory risk-reward ratios. Total margin usage capped at 90% with AI-controlled allocation.
+                    </p>
+                </div>
+
+                <!-- Feature 3 -->
+                <div class="p-8 bg-gradient-to-br from-cyan-50 to-teal-50 rounded-2xl card-hover">
+                    <div class="w-14 h-14 gradient-bg rounded-xl flex items-center justify-center mb-6">
+                        <svg class="w-8 h-8 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"></path>
+                        </svg>
+                    </div>
+                    <h3 class="text-2xl font-bold text-gray-900 mb-3">Low-Latency Execution</h3>
+                    <p class="text-gray-600 leading-relaxed">
+                        Multi-exchange API integration with automatic precision handling. Priority execution and real-time slippage control for optimal trade execution.
+                    </p>
+                </div>
+
+                <!-- Feature 4 -->
+                <div class="p-8 bg-gradient-to-br from-teal-50 to-green-50 rounded-2xl card-hover">
+                    <div class="w-14 h-14 gradient-bg rounded-xl flex items-center justify-center mb-6">
+                        <svg class="w-8 h-8 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 19v-6a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2a2 2 0 002-2zm0 0V9a2 2 0 012-2h2a2 2 0 012 2v10m-6 0a2 2 0 002 2h2a2 2 0 002-2m0 0V5a2 2 0 012-2h2a2 2 0 012 2v14a2 2 0 01-2 2h-2a2 2 0 01-2-2z"></path>
+                        </svg>
+                    </div>
+                    <h3 class="text-2xl font-bold text-gray-900 mb-3">Self-Learning System</h3>
+                    <p class="text-gray-600 leading-relaxed">
+                        AI analyzes last 20 trading cycles, identifies best/worst performers, calculates win rates, and autonomously adapts strategy based on results.
+                    </p>
+                </div>
+
+                <!-- Feature 5 -->
+                <div class="p-8 bg-gradient-to-br from-green-50 to-yellow-50 rounded-2xl card-hover">
+                    <div class="w-14 h-14 gradient-bg rounded-xl flex items-center justify-center mb-6">
+                        <svg class="w-8 h-8 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M7 12l3-3 3 3 4-4M8 21l4-4 4 4M3 4h18M4 4h16v12a1 1 0 01-1 1H5a1 1 0 01-1-1V4z"></path>
+                        </svg>
+                    </div>
+                    <h3 class="text-2xl font-bold text-gray-900 mb-3">Professional Dashboard</h3>
+                    <p class="text-gray-600 leading-relaxed">
+                        Binance-style interface with real-time equity curves, performance charts, complete decision logs, and 5-second data refresh.
+                    </p>
+                </div>
+
+                <!-- Feature 6 -->
+                <div class="p-8 bg-gradient-to-br from-yellow-50 to-orange-50 rounded-2xl card-hover">
+                    <div class="w-14 h-14 gradient-bg rounded-xl flex items-center justify-center mb-6">
+                        <svg class="w-8 h-8 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3.055 11H5a2 2 0 012 2v1a2 2 0 002 2 2 2 0 012 2v2.945M8 3.935V5.5A2.5 2.5 0 0010.5 8h.5a2 2 0 012 2 2 2 0 104 0 2 2 0 012-2h1.064M15 20.488V18a2 2 0 012-2h3.064M21 12a9 9 0 11-18 0 9 9 0 0118 0z"></path>
+                        </svg>
+                    </div>
+                    <h3 class="text-2xl font-bold text-gray-900 mb-3">Multi-Exchange Support</h3>
+                    <p class="text-gray-600 leading-relaxed">
+                        Trade on Binance, Hyperliquid DEX, and Aster DEX with unified interface. Seamless exchange switching with consistent API layer.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- How It Works Section -->
+    <section id="how-it-works" class="py-20 px-4 sm:px-6 lg:px-8 bg-gray-50">
+        <div class="max-w-7xl mx-auto">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl md:text-5xl font-bold text-gray-900 mb-4">
+                    How <span class="gradient-text">NOFX</span> Works
+                </h2>
+                <p class="text-xl text-gray-600 max-w-2xl mx-auto">
+                    Intelligent AI decision flow executed every 3-5 minutes
+                </p>
+            </div>
+
+            <div class="space-y-8">
+                <!-- Step 1 -->
+                <div class="flex flex-col md:flex-row items-center gap-8 bg-white p-8 rounded-2xl shadow-sm">
+                    <div class="flex-shrink-0 w-16 h-16 gradient-bg rounded-full flex items-center justify-center text-white text-2xl font-bold">
+                        1
+                    </div>
+                    <div class="flex-1">
+                        <h3 class="text-2xl font-bold text-gray-900 mb-2">Analyze Historical Performance</h3>
+                        <p class="text-gray-600">
+                            Review last 20 trading cycles, calculate win rates, profit/loss ratios, and identify best/worst performing assets with accurate USDT PnL.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Step 2 -->
+                <div class="flex flex-col md:flex-row items-center gap-8 bg-white p-8 rounded-2xl shadow-sm">
+                    <div class="flex-shrink-0 w-16 h-16 gradient-bg rounded-full flex items-center justify-center text-white text-2xl font-bold">
+                        2
+                    </div>
+                    <div class="flex-1">
+                        <h3 class="text-2xl font-bold text-gray-900 mb-2">Get Account Status</h3>
+                        <p class="text-gray-600">
+                            Monitor total equity, available balance, open positions, unrealized P/L, margin usage rate, and daily performance tracking.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Step 3 -->
+                <div class="flex flex-col md:flex-row items-center gap-8 bg-white p-8 rounded-2xl shadow-sm">
+                    <div class="flex-shrink-0 w-16 h-16 gradient-bg rounded-full flex items-center justify-center text-white text-2xl font-bold">
+                        3
+                    </div>
+                    <div class="flex-1">
+                        <h3 class="text-2xl font-bold text-gray-900 mb-2">Analyze Market Data</h3>
+                        <p class="text-gray-600">
+                            Fetch multi-timeframe data (3min + 4hour), calculate technical indicators (RSI, MACD, EMA, ATR), and filter by liquidity (>15M USD).
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Step 4 -->
+                <div class="flex flex-col md:flex-row items-center gap-8 bg-white p-8 rounded-2xl shadow-sm">
+                    <div class="flex-shrink-0 w-16 h-16 gradient-bg rounded-full flex items-center justify-center text-white text-2xl font-bold">
+                        4
+                    </div>
+                    <div class="flex-1">
+                        <h3 class="text-2xl font-bold text-gray-900 mb-2">AI Decision Making</h3>
+                        <p class="text-gray-600">
+                            AI reviews historical feedback, analyzes raw sequence data with full freedom, uses Chain of Thought reasoning, and outputs structured decisions.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Step 5 -->
+                <div class="flex flex-col md:flex-row items-center gap-8 bg-white p-8 rounded-2xl shadow-sm">
+                    <div class="flex-shrink-0 w-16 h-16 gradient-bg rounded-full flex items-center justify-center text-white text-2xl font-bold">
+                        5
+                    </div>
+                    <div class="flex-1">
+                        <h3 class="text-2xl font-bold text-gray-900 mb-2">Execute Trades</h3>
+                        <p class="text-gray-600">
+                            Priority execution (close first, then open), risk checks, automatic precision handling, and real-time order execution via exchange APIs.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Step 6 -->
+                <div class="flex flex-col md:flex-row items-center gap-8 bg-white p-8 rounded-2xl shadow-sm">
+                    <div class="flex-shrink-0 w-16 h-16 gradient-bg rounded-full flex items-center justify-center text-white text-2xl font-bold">
+                        6
+                    </div>
+                    <div class="flex-1">
+                        <h3 class="text-2xl font-bold text-gray-900 mb-2">Record & Learn</h3>
+                        <p class="text-gray-600">
+                            Save complete decision logs with Chain of Thought, update performance database, calculate accurate PnL with leverage, and feed back into next cycle.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Exchanges Section -->
+    <section id="exchanges" class="py-20 px-4 sm:px-6 lg:px-8 bg-white">
+        <div class="max-w-7xl mx-auto">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl md:text-5xl font-bold text-gray-900 mb-4">
+                    Supported <span class="gradient-text">Exchanges</span>
+                </h2>
+                <p class="text-xl text-gray-600 max-w-2xl mx-auto">
+                    Trade seamlessly across multiple platforms with unified interface
+                </p>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-8">
+                <!-- Binance -->
+                <div class="p-8 bg-gradient-to-br from-yellow-50 to-orange-50 rounded-2xl text-center card-hover">
+                    <div class="w-20 h-20 bg-yellow-400 rounded-2xl mx-auto mb-6 flex items-center justify-center">
+                        <span class="text-3xl font-bold text-white">B</span>
+                    </div>
+                    <h3 class="text-2xl font-bold text-gray-900 mb-3">Binance</h3>
+                    <p class="text-gray-600 mb-4">
+                        World's largest crypto exchange with deep liquidity and comprehensive futures markets.
+                    </p>
+                    <div class="text-sm text-gray-500">
+                        ✓ Futures Trading<br/>
+                        ✓ High Liquidity<br/>
+                        ✓ Low Fees
+                    </div>
+                </div>
+
+                <!-- Hyperliquid -->
+                <div class="p-8 bg-gradient-to-br from-blue-50 to-purple-50 rounded-2xl text-center card-hover">
+                    <div class="w-20 h-20 bg-blue-500 rounded-2xl mx-auto mb-6 flex items-center justify-center">
+                        <span class="text-3xl font-bold text-white">H</span>
+                    </div>
+                    <h3 class="text-2xl font-bold text-gray-900 mb-3">Hyperliquid</h3>
+                    <p class="text-gray-600 mb-4">
+                        High-performance decentralized perpetual futures exchange with no API keys needed.
+                    </p>
+                    <div class="text-sm text-gray-500">
+                        ✓ Decentralized<br/>
+                        ✓ Ethereum Wallet<br/>
+                        ✓ Testnet Support
+                    </div>
+                </div>
+
+                <!-- Aster DEX -->
+                <div class="p-8 bg-gradient-to-br from-purple-50 to-pink-50 rounded-2xl text-center card-hover">
+                    <div class="w-20 h-20 bg-purple-500 rounded-2xl mx-auto mb-6 flex items-center justify-center">
+                        <span class="text-3xl font-bold text-white">A</span>
+                    </div>
+                    <h3 class="text-2xl font-bold text-gray-900 mb-3">Aster DEX</h3>
+                    <p class="text-gray-600 mb-4">
+                        Binance-compatible DEX with API wallet system and multi-chain support.
+                    </p>
+                    <div class="text-sm text-gray-500">
+                        ✓ Binance API Compatible<br/>
+                        ✓ Lower Fees<br/>
+                        ✓ Multi-chain
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Screenshots Section -->
+    <section id="demo" class="py-20 px-4 sm:px-6 lg:px-8 bg-gray-50">
+        <div class="max-w-7xl mx-auto">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl md:text-5xl font-bold text-gray-900 mb-4">
+                    See NOFX in <span class="gradient-text">Action</span>
+                </h2>
+                <p class="text-xl text-gray-600 max-w-2xl mx-auto">
+                    Professional trading interface with real-time monitoring
+                </p>
+            </div>
+
+            <div class="space-y-8">
+                <!-- Competition Mode Screenshot -->
+                <div class="bg-white rounded-2xl shadow-lg overflow-hidden">
+                    <div class="p-6 bg-gradient-to-r from-purple-600 to-blue-600">
+                        <h3 class="text-2xl font-bold text-white mb-2">Competition Mode</h3>
+                        <p class="text-white/90">Multi-AI leaderboard with real-time performance comparison</p>
+                    </div>
+                    <div class="p-8 bg-gray-900 text-center">
+                        <div class="text-gray-400 text-lg">
+                            📊 Competition Dashboard Screenshot
+                        </div>
+                        <p class="text-gray-500 mt-4">
+                            Real-time AI battle: Qwen vs DeepSeek with live ROI tracking and performance charts
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Details Page Screenshot -->
+                <div class="bg-white rounded-2xl shadow-lg overflow-hidden">
+                    <div class="p-6 bg-gradient-to-r from-blue-600 to-cyan-600">
+                        <h3 class="text-2xl font-bold text-white mb-2">Trader Details</h3>
+                        <p class="text-white/90">Complete trading dashboard with equity curves and decision logs</p>
+                    </div>
+                    <div class="p-8 bg-gray-900 text-center">
+                        <div class="text-gray-400 text-lg">
+                            📈 Trading Dashboard Screenshot
+                        </div>
+                        <p class="text-gray-500 mt-4">
+                            Professional interface with live positions, AI reasoning, and expandable Chain of Thought
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Team Section -->
+    <section id="team" class="py-20 px-4 sm:px-6 lg:px-8 bg-white">
+        <div class="max-w-7xl mx-auto">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl md:text-5xl font-bold text-gray-900 mb-4">
+                    Meet the <span class="gradient-text">Team</span>
+                </h2>
+                <p class="text-xl text-gray-600 max-w-2xl mx-auto">
+                    Backed by Amber.ac with experienced founders
+                </p>
+            </div>
+
+            <div class="grid md:grid-cols-2 gap-8 max-w-4xl mx-auto">
+                <!-- Team Member 1 -->
+                <div class="bg-gradient-to-br from-purple-50 to-blue-50 p-8 rounded-2xl text-center card-hover">
+                    <div class="w-24 h-24 gradient-bg rounded-full mx-auto mb-6 flex items-center justify-center">
+                        <span class="text-4xl font-bold text-white">T</span>
+                    </div>
+                    <h3 class="text-2xl font-bold text-gray-900 mb-2">Tinkle</h3>
+                    <p class="text-purple-600 font-medium mb-4">Co-Founder</p>
+                    <a href="https://x.com/Web3Tinkle" target="_blank" class="inline-flex items-center text-gray-600 hover:text-purple-600 transition">
+                        <svg class="w-5 h-5 mr-2" fill="currentColor" viewBox="0 0 24 24">
+                            <path d="M23.953 4.57a10 10 0 01-2.825.775 4.958 4.958 0 002.163-2.723c-.951.555-2.005.959-3.127 1.184a4.92 4.92 0 00-8.384 4.482C7.69 8.095 4.067 6.13 1.64 3.162a4.822 4.822 0 00-.666 2.475c0 1.71.87 3.213 2.188 4.096a4.904 4.904 0 01-2.228-.616v.06a4.923 4.923 0 003.946 4.827 4.996 4.996 0 01-2.212.085 4.936 4.936 0 004.604 3.417 9.867 9.867 0 01-6.102 2.105c-.39 0-.779-.023-1.17-.067a13.995 13.995 0 007.557 2.209c9.053 0 13.998-7.496 13.998-13.985 0-.21 0-.42-.015-.63A9.935 9.935 0 0024 4.59z"/>
+                        </svg>
+                        @Web3Tinkle
+                    </a>
+                </div>
+
+                <!-- Team Member 2 -->
+                <div class="bg-gradient-to-br from-blue-50 to-cyan-50 p-8 rounded-2xl text-center card-hover">
+                    <div class="w-24 h-24 gradient-bg rounded-full mx-auto mb-6 flex items-center justify-center">
+                        <span class="text-4xl font-bold text-white">Z</span>
+                    </div>
+                    <h3 class="text-2xl font-bold text-gray-900 mb-2">Zack</h3>
+                    <p class="text-purple-600 font-medium mb-4">Co-Founder</p>
+                    <a href="https://x.com/0x_ZackH" target="_blank" class="inline-flex items-center text-gray-600 hover:text-purple-600 transition">
+                        <svg class="w-5 h-5 mr-2" fill="currentColor" viewBox="0 0 24 24">
+                            <path d="M23.953 4.57a10 10 0 01-2.825.775 4.958 4.958 0 002.163-2.723c-.951.555-2.005.959-3.127 1.184a4.92 4.92 0 00-8.384 4.482C7.69 8.095 4.067 6.13 1.64 3.162a4.822 4.822 0 00-.666 2.475c0 1.71.87 3.213 2.188 4.096a4.904 4.904 0 01-2.228-.616v.06a4.923 4.923 0 003.946 4.827 4.996 4.996 0 01-2.212.085 4.936 4.936 0 004.604 3.417 9.867 9.867 0 01-6.102 2.105c-.39 0-.779-.023-1.17-.067a13.995 13.995 0 007.557 2.209c9.053 0 13.998-7.496 13.998-13.985 0-.21 0-.42-.015-.63A9.935 9.935 0 0024 4.59z"/>
+                        </svg>
+                        @0x_ZackH
+                    </a>
+                </div>
+            </div>
+
+            <div class="mt-12 text-center">
+                <div class="inline-block px-6 py-3 bg-gradient-to-r from-orange-100 to-red-100 rounded-full">
+                    <span class="text-orange-600 font-semibold">🏢 Backed by </span>
+                    <a href="https://amber.ac" target="_blank" class="text-orange-700 font-bold hover:underline">Amber.ac</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Investment CTA Section -->
+    <section id="investment" class="py-20 px-4 sm:px-6 lg:px-8 gradient-bg">
+        <div class="max-w-4xl mx-auto text-center">
+            <h2 class="text-4xl md:text-5xl font-bold text-white mb-6">
+                Seed Funding Round Open
+            </h2>
+            <p class="text-xl text-white/90 mb-8 max-w-2xl mx-auto">
+                We're building the universal AI trading operating system for all financial markets. Join us in revolutionizing algorithmic trading.
+            </p>
+            
+            <div class="bg-white/10 backdrop-blur-sm rounded-2xl p-8 mb-8">
+                <div class="grid md:grid-cols-3 gap-6 text-white">
+                    <div>
+                        <div class="text-3xl font-bold mb-2">💰</div>
+                        <div class="text-lg font-semibold">Seed Round</div>
+                        <div class="text-white/80">Currently Raising</div>
+                    </div>
+                    <div>
+                        <div class="text-3xl font-bold mb-2">🚀</div>
+                        <div class="text-lg font-semibold">Live Product</div>
+                        <div class="text-white/80">Proven in Crypto Markets</div>
+                    </div>
+                    <div>
+                        <div class="text-3xl font-bold mb-2">🌍</div>
+                        <div class="text-lg font-semibold">Global Expansion</div>
+                        <div class="text-white/80">All Financial Markets</div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="flex flex-col sm:flex-row gap-4 justify-center">
+                <a href="https://x.com/Web3Tinkle" target="_blank" class="px-8 py-4 bg-white text-purple-600 rounded-lg font-semibold text-lg hover:bg-gray-100 transition shadow-lg">
+                    Contact Tinkle
+                </a>
+                <a href="https://x.com/0x_ZackH" target="_blank" class="px-8 py-4 bg-white text-purple-600 rounded-lg font-semibold text-lg hover:bg-gray-100 transition shadow-lg">
+                    Contact Zack
+                </a>
+            </div>
+
+            <p class="mt-6 text-white/80 text-sm">
+                For partnerships and collaborations, DM 
+                <a href="https://x.com/nofx_ai" target="_blank" class="underline hover:text-white">@nofx_ai</a>
+            </p>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-white py-12 px-4 sm:px-6 lg:px-8">
+        <div class="max-w-7xl mx-auto">
+            <div class="grid md:grid-cols-4 gap-8 mb-8">
+                <!-- Brand -->
+                <div>
+                    <div class="flex items-center space-x-2 mb-4">
+                        <div class="w-10 h-10 gradient-bg rounded-lg flex items-center justify-center">
+                            <span class="text-white font-bold text-xl">N</span>
+                        </div>
+                        <span class="text-2xl font-bold">NOFX</span>
+                    </div>
+                    <p class="text-gray-400 text-sm">
+                        Universal AI Trading Operating System
+                    </p>
+                </div>
+
+                <!-- Product -->
+                <div>
+                    <h4 class="font-semibold mb-4">Product</h4>
+                    <ul class="space-y-2 text-gray-400 text-sm">
+                        <li><a href="#features" class="hover:text-white transition">Features</a></li>
+                        <li><a href="#how-it-works" class="hover:text-white transition">How It Works</a></li>
+                        <li><a href="#exchanges" class="hover:text-white transition">Exchanges</a></li>
+                        <li><a href="https://github.com/tinkle-community/nofx" target="_blank" class="hover:text-white transition">Documentation</a></li>
+                    </ul>
+                </div>
+
+                <!-- Community -->
+                <div>
+                    <h4 class="font-semibold mb-4">Community</h4>
+                    <ul class="space-y-2 text-gray-400 text-sm">
+                        <li><a href="https://github.com/tinkle-community/nofx" target="_blank" class="hover:text-white transition">GitHub</a></li>
+                        <li><a href="https://t.me/nofx_dev_community" target="_blank" class="hover:text-white transition">Telegram</a></li>
+                        <li><a href="https://x.com/nofx_ai" target="_blank" class="hover:text-white transition">Twitter</a></li>
+                        <li><a href="https://github.com/tinkle-community/nofx/blob/main/CONTRIBUTING.md" target="_blank" class="hover:text-white transition">Contributing</a></li>
+                    </ul>
+                </div>
+
+                <!-- Legal -->
+                <div>
+                    <h4 class="font-semibold mb-4">Legal</h4>
+                    <ul class="space-y-2 text-gray-400 text-sm">
+                        <li><a href="https://github.com/tinkle-community/nofx/blob/main/LICENSE" target="_blank" class="hover:text-white transition">License (AGPL-3.0)</a></li>
+                        <li><a href="https://github.com/tinkle-community/nofx/blob/main/SECURITY.md" target="_blank" class="hover:text-white transition">Security</a></li>
+                        <li><a href="https://github.com/tinkle-community/nofx/blob/main/CODE_OF_CONDUCT.md" target="_blank" class="hover:text-white transition">Code of Conduct</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="border-t border-gray-800 pt-8 flex flex-col md:flex-row justify-between items-center">
+                <p class="text-gray-400 text-sm mb-4 md:mb-0">
+                    © 2025 NOFX. Licensed under AGPL-3.0. Backed by Amber.ac
+                </p>
+                <div class="flex space-x-6">
+                    <a href="https://github.com/tinkle-community/nofx" target="_blank" class="text-gray-400 hover:text-white transition">
+                        <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24">
+                            <path fill-rule="evenodd" d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.531 1.032 1.531 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z" clip-rule="evenodd"/>
+                        </svg>
+                    </a>
+                    <a href="https://x.com/nofx_ai" target="_blank" class="text-gray-400 hover:text-white transition">
+                        <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24">
+                            <path d="M23.953 4.57a10 10 0 01-2.825.775 4.958 4.958 0 002.163-2.723c-.951.555-2.005.959-3.127 1.184a4.92 4.92 0 00-8.384 4.482C7.69 8.095 4.067 6.13 1.64 3.162a4.822 4.822 0 00-.666 2.475c0 1.71.87 3.213 2.188 4.096a4.904 4.904 0 01-2.228-.616v.06a4.923 4.923 0 003.946 4.827 4.996 4.996 0 01-2.212.085 4.936 4.936 0 004.604 3.417 9.867 9.867 0 01-6.102 2.105c-.39 0-.779-.023-1.17-.067a13.995 13.995 0 007.557 2.209c9.053 0 13.998-7.496 13.998-13.985 0-.21 0-.42-.015-.63A9.935 9.935 0 0024 4.59z"/>
+                        </svg>
+                    </a>
+                    <a href="https://t.me/nofx_dev_community" target="_blank" class="text-gray-400 hover:text-white transition">
+                        <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24">
+                            <path d="M11.944 0A12 12 0 0 0 0 12a12 12 0 0 0 12 12 12 12 0 0 0 12-12A12 12 0 0 0 12 0a12 12 0 0 0-.056 0zm4.962 7.224c.1-.002.321.023.465.14a.506.506 0 0 1 .171.325c.016.093.036.306.02.472-.18 1.898-.962 6.502-1.36 8.627-.168.9-.499 1.201-.82 1.23-.696.065-1.225-.46-1.9-.902-1.056-.693-1.653-1.124-2.678-1.8-1.185-.78-.417-1.21.258-1.91.177-.184 3.247-2.977 3.307-3.23.007-.032.014-.15-.056-.212s-.174-.041-.249-.024c-.106.024-1.793 1.14-5.061 3.345-.48.33-.913.49-1.302.48-.428-.008-1.252-.241-1.865-.44-.752-.245-1.349-.374-1.297-.789.027-.216.325-.437.893-.663 3.498-1.524 5.83-2.529 6.998-3.014 3.332-1.386 4.025-1.627 4.476-1.635z"/>
+                        </svg>
+                    </a>
+                </div>
+            </div>
+
+            <div class="mt-8 text-center">
+                <p class="text-yellow-500 text-sm font-medium">
+                    ⚠️ Risk Warning: AI auto-trading carries significant risks. Use for learning/research or test with small amounts only!
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scroll to top button -->
+    <button id="scrollTop" class="fixed bottom-8 right-8 w-12 h-12 gradient-bg rounded-full shadow-lg flex items-center justify-center text-white opacity-0 transition-opacity duration-300 hover:opacity-100">
+        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 10l7-7m0 0l7 7m-7-7v18"></path>
+        </svg>
+    </button>
+
+    <script>
+        // Scroll to top functionality
+        const scrollTopBtn = document.getElementById('scrollTop');
+        
+        window.addEventListener('scroll', () => {
+            if (window.pageYOffset > 300) {
+                scrollTopBtn.style.opacity = '1';
+            } else {
+                scrollTopBtn.style.opacity = '0';
+            }
+        });
+        
+        scrollTopBtn.addEventListener('click', () => {
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        });
+
+        // Smooth scroll for anchor links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+                }
+            });
+        });
+    </script>
+</body>
+</html>
